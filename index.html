@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Wish Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Create a Birthday Wish 🎉</h1>
+
+    <div class="input-section">
+      <label for="imageUpload">Upload a Picture:</label>
+      <input type="file" id="imageUpload" accept="image/*">
+
+      <label for="messageInput">Enter Your Message:</label>
+      <textarea id="messageInput" rows="4" placeholder="Write your birthday wish here..."></textarea>
+
+      <button onclick="generateWish()">Generate Wish</button>
+    </div>
+
+    <div class="preview" id="preview">
+      <h2>🎈 Your Birthday Card Preview 🎈</h2>
+      <img id="previewImage" src="" alt="Preview Image" />
+      <p id="previewMessage"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
